@@ -52,37 +52,42 @@ git clone https://github.com/3dtof/voxelsdk.git
 ```
 This will checkout the source code of the core SDK as well as other components.
 
-The repository has 4 subfolders:
+The repository has 5 subfolders:
 
-1. libvoxel - the Core Voxel-SDK library
-2. libti3dtof - For TI's depth camera support
-3. libvoxelpcl - For Voxel-PCL integration
-4. libvoxel-apps - For VoxelCLI and other apps
+1. Voxel - the Core Voxel-SDK library
+2. TI3DToF - For TI's depth camera support
+3. VoxelPCL - For Voxel-PCL integration
+4. App - For VoxelCLI and other apps
+5. Test - For individual test programs
 
 ## Build from source
 
 Once the source code is downloaded, you can use CMake to build the code. For each project, do the following. Please note that you need to build the projects, in the order - libvoxel, libti3dtof, libvoxelpcl, libvoxel-apps.
 
-    cd voxel-sdk
-    cd <project>
-    mkdir build
-    cd build
-    cmake -DCMAKE_BUILD_TYPE=Release ..
-    make -j2
+```
+cd voxel-sdk
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j2
+```
  
-This would build the code in release mode. If you require debug build, do 
-    cmake -DCMAKE_BUILD_TYPE=Debug ..
-    make -j2
+This would build the code in release mode. If you require debug build, do
+
+```
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+make -j2
+```
 
 ## Running from source
 
 To run from built source, you need to set a few environment variables, mentioned below.
 
-1. Set VOXEL_FW_PATH to `<path_to_voxel_sdk_folder>\libti3dtof\build\TI3DToF\ `
-2. Set VOXEL_CONF_PATH to `<path_to_voxel_sdk_folder>\libti3dtof\build\TI3DToF\ `
-3. Set VOXEL_LIB_PATH to `<path_to_voxel_sdk_folder>\libti3dtof\build\TI3DToF\ `
+1. Set VOXEL_FW_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
+2. Set VOXEL_CONF_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
+3. Set VOXEL_LIB_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
 
-In the above, <path_to_voxel_sdk_folder> needs to be replaced with absolute path of "voxel-sdk" folder in which all the four projects were cloned from GIT, in the previous step.
+In the above, `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step.
 
 ## Installation
 
@@ -117,4 +122,4 @@ Now, run the following command by being in the '<project>/build' directory.
 . make_deb.sh
 ```
 
-This would create DEB packages in the '<project>/build' directory. Do this for all the four projects 'libvoxel', 'libti3dtof', 'libvoxelpcl' and 'libvoxel-apps'.
+This would create DEB packages in the '<project>/build' directory.
