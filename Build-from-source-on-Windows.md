@@ -74,7 +74,7 @@ This will open a GUI with multiple options.
 
 ## Running SDK programs
 
-To run from compiled code as is, then you need to set a few environment variables in user/system (see [http://www.computerhope.com/issues/ch000549.htm]) or locally in the prompt or program where you intend to run an SDK program. To set environment variable in local command prompt, see [http://ss64.com/nt/set.html]. To set environment variable in Visual Studio to run an SDK program, see [http://stackoverflow.com/questions/14520786/visual-c-define-multiple-environment-variables-for-debug]. Due to a bug, in Visual Studio 2013, after you have set the required environment variables, you need to close the Visual studio and edit the ".user" file corresponding to the target, and replace all newlines within <LocalDebuggingEnvironment></LocalDebuggingEnvironment> with <code>&#x</code>d;<code>&#x</code>a;.
+To run from compiled code as is, then you need to set a few environment variables in user/system (see [http://www.computerhope.com/issues/ch000549.htm]) or locally in the prompt or program where you intend to run an SDK program. To set environment variable in local command prompt, see [http://ss64.com/nt/set.html]. To set environment variable in Visual Studio to run an SDK program, see [http://stackoverflow.com/questions/14520786/visual-c-define-multiple-environment-variables-for-debug]. Due to a bug, in Visual Studio 2013, after you have set the required environment variables, you need to close the Visual studio and edit the ".user" file corresponding to the target, and replace all newlines within <LocalDebuggingEnvironment></LocalDebuggingEnvironment> with `&#xd;&#xa;`.
 
 The following environment variables need to be set
 
