@@ -100,7 +100,7 @@ In the above,
 
 Installation is not necessary if you want to use or modify the SDK.
 
-After successful build, you can simply run the following command to install directly.
+After successful build, you can simply run the following command by being in the 'build' directory, to install directly.
 
 ```
 cmake --build . --target INSTALL --config <Config>
@@ -108,7 +108,7 @@ cmake --build . --target INSTALL --config <Config>
 
 In visual studio, build 'INSTALL' project for similar effect. In the above command, replace <Config> with 'Release' to install release build, and use 'RelWithDebInfo' if you indent to use it for debugging.
 
-This would install to `C:\Program Files\<project>`
+This would install to `C:\Program Files\Voxel`
 
 NOTE: For this work, you need run the command prompt/visual studio with administrator privileges.
 
