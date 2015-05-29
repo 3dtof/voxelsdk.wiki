@@ -104,7 +104,7 @@ sudo make install
 
 It is recommended to use the binary DEB packages if you want to install.
 
-{{Warning If you are installing as explained here, make sure that you have not installed DEB packages. If not, please uninstall them first and then install from source.}}
+WARNING: If you are installing as explained here, make sure that you have not installed DEB packages. If not, please uninstall them first and then install from source.
 
 ## Create Installable Packages
 
