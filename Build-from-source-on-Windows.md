@@ -110,21 +110,21 @@ In visual studio, build 'INSTALL' project for similar effect. In the above comma
 
 This would install to `C:\Program Files\<project>`
 
-{{note For this work, you need run the command prompt/visual studio with administrator privileges.}}
+NOTE: For this work, you need run the command prompt/visual studio with administrator privileges.
 
-{{Warning If you are installing as explained here, make sure that you have not installed using the binary installer. If not, please uninstall it first and then install from source.}}
+WARNING: If you are installing as explained here, make sure that you have not installed using the binary installer. If not, please uninstall it first and then install from source.
 
 The following steps need to be taken manually for installation from source to be usable -
 
 1. Please manually copy
 
 ```
-C:\Program Files\libti3dtof\lib\voxel\libti3dtof.dll ->  C:\Program Files\VoxelCommon\lib
-C:\Program Files\libti3dtof\lib\voxel\libti3dtof.lib ->  C:\Program Files\VoxelCommon\lib
-C:\Program Files\libti3dtof\lib\voxel\OPT9220A.dml -> C:\Program Files\VoxelCommon\conf
-C:\Program Files\libti3dtof\lib\voxel\OPT9220_0v27.fw -> C:\Program Files\VoxelCommon\fw
-C:\Program Files\libti3dtof\lib\voxel\OPT9221.dml -> C:\Program Files\VoxelCommon\conf
-C:\Program Files\libti3dtof\lib\voxel\OPT9221_0v6.tip -> C:\Program Files\VoxelCommon\fw
+C:\Program Files\Voxel\lib\voxel\libti3dtof.dll ->  C:\Program Files\VoxelCommon\lib
+C:\Program Files\Voxel\lib\voxel\libti3dtof.lib ->  C:\Program Files\VoxelCommon\lib
+C:\Program Files\Voxel\lib\voxel\OPT9220A.dml -> C:\Program Files\VoxelCommon\conf
+C:\Program Files\Voxel\lib\voxel\OPT9220_0v27.fw -> C:\Program Files\VoxelCommon\fw
+C:\Program Files\Voxel\lib\voxel\OPT9221.dml -> C:\Program Files\VoxelCommon\conf
+C:\Program Files\Voxel\lib\voxel\OPT9221_0v6.tip -> C:\Program Files\VoxelCommon\fw
 ```
 
 2. Set PATH in your environment variables (user or system or local command prompt), to include the following -
@@ -133,23 +133,21 @@ C:\Program Files\libti3dtof\lib\voxel\OPT9221_0v6.tip -> C:\Program Files\VoxelC
 C:\Program Files\PCL 1.7.2\bin
 C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin
 C:\Qt\Qt5.4.0\5.4\msvc2013_win64\bin
-C:\Program Files\libvoxel\bin
-C:\Program Files\libvoxel\lib
-C:\Program Files\libvoxelpcl\lib
+C:\Program Files\Voxel\bin
+C:\Program Files\Voxel\lib
 ```
 
 ## Create Installable Packages
 
 Creation of an installable is not necessary if you want to use or modify the SDK.
 
-(FIXME: Update these instructions for the unified build)
-
-To create installable package, please ensure that 'NSIS' [http://nsis.sourceforge.net/] is installed in your system. Follow the steps given below.
-1. Install (a) libvoxel, (b) libti3dtof, and (c) libvoxelpcl, using instructions given in the previous section on "Installation"
-2. Now, run the following command by being in the 'libvoxel-apps/build' directory. `cmake --build . --target PACKAGE --config Release`
+To create installable package, please ensure that 'NSIS' [http://nsis.sourceforge.net/] is installed in your system. Now, run the following command in the build directory -
+```
+cmake --build . --target PACKAGE --config Release
+```
 
 In visual studio, build 'PACKAGE' project for similar effect.
 
-{{note For this work, you need run the command prompt/visual studio with administrator privileges.}}
+NOTE: For this work, you need run the command prompt/visual studio with administrator privileges.
 
 This would create an installable package `Voxel SDK-<version>-Win<arch>.exe` in the build directory.
