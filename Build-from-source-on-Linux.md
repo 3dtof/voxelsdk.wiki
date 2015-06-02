@@ -62,7 +62,7 @@ The repository has 5 subfolders:
 
 ## Build from source
 
-Once the source code is downloaded, you can use CMake to build the code. For each project, do the following. Please note that you need to build the projects, in the order - libvoxel, libti3dtof, libvoxelpcl, libvoxel-apps.
+Once the source code is downloaded, you can use CMake to build the code as follows -
 
 ```
 cd voxel-sdk
