@@ -93,11 +93,9 @@ In the above, `<path_to_voxel_sdk_folder>` needs to be replaced with absolute pa
 
 Installation is not necessary to use or modify the Voxel SDK.
 
-After successful build, you can simply run the following command to install directly,
+After successful build, you can simply run the following command by being in 'voxel-sdk/build' to install directly,
 
 ```
-cd voxel-sdk
-cd <project>
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ..
 sudo make install
 ```
@@ -116,10 +114,10 @@ To create DEB packages, please ensure that 'dpkg-dev' is already installed. If n
 sudo apt-get install dpkg-dev
 ```
 
-Now, run the following command by being in the '<project>/build' directory.
+Now, run the following command by being in the 'voxel-sdk/build' directory.
 
 ```
 . make_deb.sh
 ```
 
-This would create DEB packages in the '<project>/build' directory.
+This would create DEB packages in the 'voxel-sdk/build' directory.
