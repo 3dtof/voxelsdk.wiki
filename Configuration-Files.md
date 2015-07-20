@@ -101,10 +101,7 @@ This consists of four possible sections
 
 4. **calib** section. This is the main section which consists of various calibration parameters for achieving correct streaming data under the conditions meant for this camera profile (that is, short range/long range, etc.). The key-values specified in this section, could vary with what types of calibrations are supported by the current depth camera. 
   1. Most of these parameters correspond to real parameters of the depth camera, except for those which multiple values such as 'y_cross_talk_coeff_f1', 'phase_lin_coeff0'. In those multi-valued cases, internally they would map to multiple 'actual' parameters in a natural way. For instance, the pair value (complex number) for 'y_cross_talk_coeff_f1' maps to values for 'filt_coeff_y_re_f1' and 'filt_coeff_y_im_f1'. 
-  2. This section also supports parameters with values as file names. Such values need to begin with 'file:'. The file specified here should be placed in configuration directory itself. Example:
-```ini
-phasecorrection = file:TintinCDKCameraTestPhaseOffset.bin
-```
+  2. This section also supports parameters with values as file names. Such values need to begin with 'file:'. The file specified here should be placed in configuration directory itself. Example: See 'phasecorrection' in the above example.
   3. Per-pixel phase offset correction is specified in a '.bin' file with key-value in camera profile as mentioned above. Note that this has to be generated without any binning or ROI (region-of-interest) enabled. The format of the '.bin' file is as follows.
 ```
 1. 2-bytes -- unsigned short integer for 'rows'
