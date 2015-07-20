@@ -101,5 +101,7 @@ This consists of four possible sections
 
 4. **calib** section. This is the main section which consists of various calibration parameters for achieving correct streaming data under the conditions meant for this camera profile (that is, short range/long range, etc.). The key-values specified in this section, could vary with what types of calibrations are supported by the current depth camera. Most of these parameters correspond to real parameters of the depth camera, except for those which multiple values such as 'y_cross_talk_coeff_f1', 'phase_lin_coeff0'. In those multi-valued cases, internally they would map to multiple 'actual' parameters in a natural way. For instance, the pair value (complex number) for 'y_cross_talk_coeff_f1' maps to values for 'filt_coeff_y_re_f1' and 'filt_coeff_y_im_f1'.
 
+Voxel SDK consists of a test tool '[[CameraSystemConfigTest Tool]]' which can be used to manipulate from command-line, these camera profiles for a depth camera.
+
 # DML file
 DML file which follows XML syntax, is a way by which all parameters valid for a depth camera are specified.
