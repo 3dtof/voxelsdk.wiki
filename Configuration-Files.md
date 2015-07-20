@@ -105,6 +105,14 @@ This consists of four possible sections
 ```ini
 phasecorrection = file:TintinCDKCameraTestPhaseOffset.bin
 ```
+  3. Per-pixel phase offset correction is specified in a '.bin' file with key-value in camera profile as mentioned above. Note that this has to be generated without any binning or ROI (region-of-interest) enabled. The format of the '.bin' file is as follows.
+```
+1. 2-bytes -- unsigned short integer for 'rows'
+2. 2-bytes -- unsigned short integer for 'columns'
+3. 2-bytes (Bit field) 
+  ||---- 12-bits RESERVED ----||4-bits for dealiased phase mask used while calibrating||
+4. Row-ordered per-pixel phase offsets as signed short integers (16-bit)
+```
 
 Voxel SDK consists of a test tool '[[CameraSystemConfigTest Tool]]' which can be used to manipulate from command-line, these camera profiles for a depth camera.
 
