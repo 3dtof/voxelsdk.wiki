@@ -169,4 +169,4 @@ As mentioned before, Voxel SDK has a pluggable architecture to add support for d
 
 ## Voxel SDK API Documentation
 
-Voxel SDK API documentation is available [FIXME: here](http://{{SERVERNAME}}/voxel-sdk/api/libvoxel/index.xhtml Voxel SDK API documentation)
+Voxel SDK API documentation is available [here](http://3dtof.github.io/voxelsdk-doc/index.xhtml)
