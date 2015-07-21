@@ -1,8 +1,9 @@
 Voxel SDK is a generic depth camera SDK. It has a pluggable architecture to add support to any depth camera. Currently, it has support for the following depth cameras:
 
 * Voxel-14
-* Voxel-24
-* OPT8241-CDK
+* Voxel-D
+* OPT8140-CDK ("Haddock")
+* OPT8241-CDK ("TinTin")
 
 This section provides a detailed documentation about Voxel SDK. Also, this explains and provides sample applications using the SDK.
 
