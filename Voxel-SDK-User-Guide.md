@@ -14,18 +14,18 @@ We will use CMake build system in this example. Please install all pre-requisite
 * First, let's create a directory 'DepthCapture'. 
 * Now, let's define a CMake project in CMakeLists.txt,
 
-```
+```cmake
 CMAKE_MINIMUM_REQUIRED(VERSION 2.8.11)
 PROJECT(DepthCameraCapture)
 ```
 * In order to use Voxel SDK in your application, you need to first let CMake find it and make it's headers and libraries available. To do so, add this line in CMakeLists.txt.
 
-```
+```cmake
 FIND_PACKAGE(Voxel 0.1.0 REQUIRED)
 ```
 * Voxel uses C++11. In Linux, GCC needs it to be explicitly mentioned:
 
-```
+```cmake
 IF(CMAKE_SYSTEM_NAME STREQUAL "Linux")
   ADD_DEFINITIONS(-std=c++11)
 ENDIF()
@@ -33,27 +33,27 @@ ENDIF()
 
 * Now, let's define our application executable, as follows:
 
-```
+```cmake
 ADD_EXECUTABLE(DepthCapture DepthCapture.cpp)
 ```
 where DepthCapture.cpp is the actual application source code using the Voxel SDK.
 * CMake needs to use Voxel SDK headers for DepthCapture executable. Also, it needs to link it to Voxel SDK libraries. This can be done as follows:
 
-```
+```cmake
 TARGET_INCLUDE_DIRECTORIES(DepthCapture PUBLIC ${VOXEL_INCLUDE_DIRS})
 TARGET_LINK_LIBRARIES(DepthCapture ${VOXEL_LIBRARIES})
 ```
 
 * Let's now use Voxel SDK in DepthCapture.cpp. Include the Voxel CameraSystem as follows:
 
-```
+```c++
 #include "CameraSystem.h"
 using namespace Voxel;
 ```
 
 * Now, in main(), do the following:
 
-```
+```c++
   CameraSystem sys;
  
   // Get all valid detected devices
@@ -110,7 +110,7 @@ using namespace Voxel;
 
 * Valid frame types are 
 
-```
+```c++
 DepthCamera::FRAME_RAW_FRAME_UNPROCESSED
 DepthCamera::FRAME_RAW_FRAME_PROCESSED
 DepthCamera::FRAME_DEPTH_FRAME
@@ -119,7 +119,7 @@ DepthCamera::FRAME_XYZI_POINT_CLOUD_FRAME
 
 * Callback function needs of the following signature:
 
-```
+```c++
 void callbackfunction(DepthCamera &dc, const Frame &frame, DepthCamera::FrameType c);
 ```
 
@@ -129,14 +129,14 @@ where 'frame' is the required type of frame, one of RawFrame, DepthFrame or Poin
 
 * Now, all things are set, just need to start capture. To do so,
 
-```
+```c++
   depthCamera->start();
 ```
 Return value is a boolean indicating whether capture started or not.
 
 * To stop capture call,
 
-```
+```c++
   depthCamera->stop();
 ```
 
@@ -146,7 +146,7 @@ To get the full example, download the latest version DepthCapture-X.Y.Z.zip from
 
 Now, to build this example do the following in a terminal. This assumes you are in the directory where CMakeLists.txt and DepthCapture.cpp are present.
 
-```
+```bash
 mkdir build
 cd build
 cmake-gui .. ## Configure and generate required project
@@ -154,7 +154,7 @@ cmake-gui .. ## Configure and generate required project
 
 Now, you can build the example directory in terminal, via
 
-```
+```bash
 make # in Linux terminal
 cmake --build . --target ALL_BUILD --config Release # in Windows terminal
 ```
