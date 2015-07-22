@@ -68,10 +68,10 @@ delay_fb_dc_corr_mode = 0
 phasecorrection = file:TintinCDKCameraTestPhaseOffset.bin
 freq_corr_at = 48.0
 freq_corr = 1.0
-y_cross_talk_coeff_f1 = (0.0, 0.0)
-y_cross_talk_coeff_f2 = (0.00214443594081, -0.00121685363254)
-x_cross_talk_coeff_f1 = (-0.0864171865186, -0.139859288441)
-x_cross_talk_coeff_f2 = (-0.0236936146941, -0.0143845108448)
+y_filt_coeff_f1 = (0.0, 0.0)
+y_filt_coeff_f2 = (0.00214443594081, -0.00121685363254)
+x_filt_coeff_f1 = (-0.0864171865186, -0.139859288441)
+x_filt_coeff_f2 = (-0.0236936146941, -0.0143845108448)
 phase_lin_coeff1 = 200 372 544 715 887 1059 1231 1426 1636 1847 2058 2269 2479 2687 2882 3078
 phase_lin_coeff0 = 100 404 709 1013 1318 1622 1927 2231 2536 2840 3145 3449 3754 4000 4000 4000
 phase_lin_corr_period = 2
@@ -100,7 +100,7 @@ This consists of four possible sections
 3. **params** section. This is an optional section which contains a list of parameters which are to be applied when this particular camera profile is selected.
 
 4. **calib** section. This is the main section which consists of various calibration parameters for achieving correct streaming data under the conditions meant for this camera profile (that is, short range/long range, etc.). The key-values specified in this section, could vary with what types of calibrations are supported by the current depth camera. 
-  1. Most of these parameters correspond to real parameters of the depth camera, except for those which multiple values such as 'y_cross_talk_coeff_f1', 'phase_lin_coeff0'. In those multi-valued cases, internally they would map to multiple 'actual' parameters in a natural way. For instance, the pair value (complex number) for 'y_cross_talk_coeff_f1' maps to values for 'filt_coeff_y_re_f1' and 'filt_coeff_y_im_f1'. 
+  1. Most of these parameters correspond to real parameters of the depth camera, except for those which multiple values such as 'y_filt_coeff_f1', 'phase_lin_coeff0'. In those multi-valued cases, internally they would map to multiple 'actual' parameters in a natural way. For instance, the pair value (complex number) for 'y_filt_coeff_f1' maps to values for 'filt_coeff_y_re_f1' and 'filt_coeff_y_im_f1'. 
   2. This section also supports parameters with values as file names. Such values need to begin with 'file:'. The file specified here should be placed in configuration directory itself. Example: See 'phasecorrection' in the above example.
   3. Per-pixel phase offset correction is specified in a '.bin' file with key-value in camera profile as mentioned above. Note that this has to be generated without any binning or ROI (region-of-interest) enabled. The format of the '.bin' file is as follows.
 ```
