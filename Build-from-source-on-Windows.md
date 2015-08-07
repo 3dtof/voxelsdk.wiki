@@ -17,7 +17,8 @@ WARNING: If you have any version of Voxel-SDK installed, kindly uninstall using 
 There are two optional pre-requisites,
 
 1. Doxygen -- for generating source documentation. Download and install from [http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9.1-setup.exe]
-2. SWIG -- for generating Python bindings.
+2. GraphViz -- for generating class heirarchy images for Doxygen [http://www.graphviz.org/Download.php]
+3. SWIG -- for generating Python bindings.
 
 To install SWIG (>= 3.0),
 
