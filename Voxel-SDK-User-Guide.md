@@ -140,7 +140,7 @@ Return value is a boolean indicating whether capture started or not.
   depthCamera->stop();
 ```
 
-To get the full example, download the latest version DepthCapture-X.Y.Z.zip from [https://app.box.com/files/0/f/2936370957/Examples].
+To get the full example, download the latest version from [https://github.com/3dtof/voxelsdk-examples/releases].
 
 ### Build this Example
 
@@ -161,7 +161,7 @@ cmake --build . --target ALL_BUILD --config Release # in Windows terminal
 
 Or, you can open the generated Visual studio solution in case of Windows and compile and build it from there. In case of Linux, you can choose your favourite development environment - Eclipse, Code::Blocks, KDevelop4 and build it.
 
-{{warning For debug build, make sure that Voxel SDK and its dependencies (especially PCL) are of debug mode. You can find them in [https://app.box.com/files/0/f/2935158063/v0.1.0-Windows]}}
+WARNING: For debug build, make sure that Voxel SDK and its dependencies (especially PCL) are of debug mode. You can find debug version of PCL in [https://github.com/3dtof/pcl/releases/tag/1.7.2]. Note that debug version of these are not necessary if you use 'RelWithDebInfo' as the '--config' mode.
 
 ## Voxel SDK Architecture
 
