@@ -18,7 +18,7 @@ To install libudev and libusb related dependencies, run the following command in
 
 ## Voxel-SDK
 
-After pre-requisites have been installed, download the latest among "libvoxel-X.Y.Z-all.tgz" from [https://app.box.com/files/0/f/2935158537/Linux], unpack and install by running the following commands. Please open a terminal in the directory containing the downloaded TGZ file before running the following commands.
+After pre-requisites have been installed, download the latest among "libvoxel-X.Y.Z-all.tgz" from [https://github.com/3dtof/voxelsdk/releases], unpack and install by running the following commands. Please open a terminal in the directory containing the downloaded TGZ file before running the following commands.
 
     mkdir libvoxel
     cd libvoxel
