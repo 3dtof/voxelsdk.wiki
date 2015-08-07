@@ -6,10 +6,12 @@ Voxel-SDK binaries have been built with Visual Studio 2013 (VS2013). So, all pre
 Before Voxel-SDK can be installed on Windows, the following pre-requisites have to installed.
 
 1. Qt5 for Windows. [Click here for Qt 5.4 (64-bit).](http://download.qt.io/official_releases/qt/5.4/5.4.2/qt-opensource-windows-x86-msvc2013_64-5.4.2.exe.mirrorlist)
-2. PCL-1.7.2. [https://github.com/3dtof/pcl/releases/tag/1.7.2]. Please use PCL-1.7.2-AllInOne-win64.exe for Release builds. Please DO NOT use PCL-1.7.2-AllInOne-win64-Debug.exe, unless you are building Voxel SDK in full Debug mode. Note that if you building Voxel SDK with RelWithDebInfo (Release with debug information) mode, then please use the release version of PCL and not the debug version.
+2. PCL-1.7.2. [https://github.com/3dtof/pcl/releases/tag/1.7.2].
+
+Note: Please use PCL-1.7.2-AllInOne-win64.exe for Release builds. Please DO NOT use PCL-1.7.2-AllInOne-win64-Debug.exe, unless you are building Voxel SDK in full Debug mode. Note that if you building Voxel SDK with RelWithDebInfo (Release with debug information) mode, then please use the release version of PCL and not the debug version.
 
 ## Voxel-SDK
-After pre-requisites have been installed, download the latest "Voxel SDK-X.Y.Z-win64.exe" from [https://github.com/3dtof/voxelsdk/releases] and run it.
+After the pre-requisites have been installed, download the latest "Voxel SDK-X.Y.Z-win64.exe" from [https://github.com/3dtof/voxelsdk/releases] and run it.
 
 This would install the following components. You can choose which ones are needed in the UI of the installer.
 
@@ -17,11 +19,11 @@ This would install the following components. You can choose which ones are neede
 2. Voxel-SDK C++ headers
 3. Voxel-PCL integration
 4. Voxel-PCL C++ headers
-5. TI3DToF libraries and C++ headers -- This adds support for TI's ToF cameras (currently Voxel-14 only)
+5. TI3DToF libraries and C++ headers -- This adds support for TI's ToF cameras
 6. Voxel-SDK Test programs
 7. Voxel-SDK Applications - Currently SimpleVoxelViewer and [[Voxel CLI]]
 
 The installer also installs
 
-1. Drivers for Voxel-14
+1. Drivers for the TI ToF cameras
 2. Visual Studio 2013 runtime environment
