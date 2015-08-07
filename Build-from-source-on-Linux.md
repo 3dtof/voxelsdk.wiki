@@ -25,12 +25,13 @@ sudo dpkg -P libvoxel libvoxel-dev libvoxel-python libvoxel-pcl libvoxel-pcl-dev
 There are two optional pre-requisites,
 
 1. Doxygen -- for generating source documentation
-2. SWIG -- for generating Python bindings
+2. Graphviz -- for generating class heirarchy images in Doxygen
+3. SWIG -- for generating Python bindings
 
-To install doxygen, please run
+To install doxygen and graphviz, please run
 
 ```
-sudo apt-get install doxygen
+sudo apt-get install doxygen graphviz
 ```
 
 To install SWIG (>= 3.0), please run
