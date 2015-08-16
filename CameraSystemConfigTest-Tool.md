@@ -66,7 +66,25 @@ Detected devices:
 Successfully loaded depth camera for device 0::0451:9105::CDK010KRY0011509718412
 Successfully set parameter, section = test, name = abc, value = 123
 ```
-This writes to camera profile ID '133', in section 'test', key 'abc', value '123'.
+This writes to camera profile ID '133', in section 'test', key 'abc', value '123'. To write negative valued numbers, on Windows (CMD), do
+```bash
+> CameraSystemConfigTest -v 0x0451 -p 0x9105 -i 133 -t test -n abc -u '-123'
+Detected devices: 
+0::0451:9105::CDK010KRY0011509718412
+
+Successfully loaded depth camera for device 0::0451:9105::CDK010KRY0011509718412
+Successfully set parameter, section = test, name = abc, value = -123
+```
+
+On Linux (BASH), do
+```bash
+$ CameraSystemConfigTest -v 0x0451 -p 0x9105 -i 133 -t test -n abc -u \'-123\'
+Detected devices: 
+0::0451:9105::CDK010KRY0011509718412
+
+Successfully loaded depth camera for device 0::0451:9105::CDK010KRY0011509718412
+Successfully set parameter, section = test, name = abc, value = -123
+```
 
 # Remove a camera profile
 ```bash
