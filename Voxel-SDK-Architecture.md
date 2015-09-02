@@ -2,6 +2,8 @@
 
 Voxel SDK consists of three primary types of components
 
-1. Voxel Support Libraries
+1. [[Voxel Libraries]]
 2. [[Configuration Files]]
-3. Firmware Files
+3. [[Firmware Files]]
+
+# Environment Variables
