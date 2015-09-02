@@ -3,7 +3,7 @@ Voxel SDK has an extensible multi-library architecture with two core libraries a
 1. Voxel library (voxel.dll on Windows, libvoxel.so on Linux)
 2. TI3DToF library (ti3dtof.dll on Windows, libti3dtof.so on Linux)
 
-Typically, these two libraries are expected to be available in some path which is part of 'PATH' environment variable on Windows, and 'LD_LIBRARY_PATH' or standard path of /usr/lib on Linux.
+Typically, these two libraries are expected to be available in some path which is part of 'PATH' environment variable on Windows, and 'LD_LIBRARY_PATH' or standard path of /usr/lib on Linux. Voxel support libraries on the other hand are expected to be in some path which is part of 'VOXEL_LIB_PATH' environment variable on all platforms. In Linux, a standard of /usr/lib/voxel is also implicitly supported for Voxel support libraries.
 
 The diagram below illustrates these two core libraries and one example support library for Voxel-A board. It also shows primary classes in each of these libraries. The C++ namespace for each of the library is shown at top right corner for each library. Please click on the diagram below to get an expanded image where you can click on any of the classes to get their documentation.
 
