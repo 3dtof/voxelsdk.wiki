@@ -15,4 +15,4 @@ TI3DToF library is specific to chipsets of TI. This is not exposed to applicatio
 ## Voxel Support Libraries
 Voxel support libraries are usually board specific. They expose one or more APIs which provide factory class instances to create board-specific depth cameras and/or [filters](http://3dtof.github.io/voxelsdk-doc/group__Flt.xhtml) and/or [downloaders/programmers](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1Downloader.xhtml).
 
-![Voxel Library Architecture](http://3dtof.github.io/voxelsdk-doc/svgs/library-architecture.svg)
+[![Voxel Library Architecture](http://3dtof.github.io/voxelsdk-doc/svgs/library-architecture.svg)](http://3dtof.github.io/voxelsdk-doc/svgs/library-architecture.svg)
