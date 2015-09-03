@@ -1,5 +1,10 @@
-[Voxel::CameraSystem](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1CameraSystem.xhtml) is typically the first class to be instantiated from Voxel SDK and last object to be destroyed.
+[Voxel::CameraSystem](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1CameraSystem.xhtml) is typically the first class to be instantiated from Voxel SDK and last object to be destroyed. It can be used to create the following:
 
+1. [[Voxel::DepthCamera]] instances (derived non-abstract) specific for supported boards.
+2. [[Voxel::Filter]] instances with desired filter names.
+3. [[Voxel::Downloader]] instances for writing/reading bulk data to supported boards.
+
+## [[Voxel::DepthCamera]] Handling
 It provides simple APIs for scanning for (scan() function), connecting to (connect() function) and disconnecting from (disconnect() function) depth cameras. The following code snippet illustrates use of these functions.
 
 > **IMPORTANT**: Instance of camera system instance should not be deleted before all depth camera instances `connected' by it are disconnected.
@@ -8,6 +13,13 @@ It provides simple APIs for scanning for (scan() function), connecting to (conne
 .
 .
 .
+// Outside any function including main()...
+#include <CameraSystem.h>
+using namespace Voxel;
+.
+.
+.
+// Instantiate camera system inside your function...
 CameraSystem sys;
 
 // Get devices
@@ -57,3 +69,10 @@ if(!sys.disconnect(depthCamera)) // Disconnect not successful?
 .
 .
 ```
+Please have a look at [https://github.com/3dtof/voxelsdk-examples/tree/master/DepthCapture] for a detailed example.
+
+## [[Voxel::Filter]] Handling
+[[Voxel::Filter]] provides a simple mechanism for data filtering/processing at various stages of [data pipeline](Voxel::DepthCamera#data-pipeline) of [[Voxel::DepthCamera]]. Each [[Voxel::Filter]] is identified uniquely by a name. Using CameraSystem, one can get list of supported filters by getSupportedFilters() API. For each filter, one can get a description from getFilterDescription() API in CameraSystem. To create a filter, use createFilter() API. Please refer to [[Voxel::DepthCamera]] for ways to use a filter.
+
+> [Voxel::FilterDescription](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1FilterDescription.xhtml) tells which frame types are supported by a given filter. Only supported frame types can be used in createFilter() API for a given filter.
+
