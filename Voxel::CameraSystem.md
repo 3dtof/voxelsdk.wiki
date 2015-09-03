@@ -77,7 +77,7 @@ Please have a look at [https://github.com/3dtof/voxelsdk-examples/tree/master/De
 > [Voxel::FilterDescription](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1FilterDescription.xhtml) tells which frame types are supported by a given filter. Only supported frame types can be used in createFilter() API for a given filter.
 
 ## [[Voxel::Downloader]] Handling
-[[Voxel::Downloader]] specific to boards, can be created using CameraSystem API. getProgrammableDevices() can be used to get a list of supported programmable devices. A [[Voxel::Downloader]] instance for any of those devices can be created using getDownloader() API. Unlike [[Voxel::DepthCamera]], there is no disconnect() method required for [[Voxel::Downloader]]. When the [[Voxel::Downloader]] instance goes out of scope, it gets automatically destroyed.
+[[Voxel::Downloader]] specific to boards, can be created using CameraSystem API. getProgrammableDevices() can be used to get a list of supported programmable devices. A [[Voxel::Downloader]] instance for any of those devices can be created using getDownloader() API. Unlike [[Voxel::DepthCamera]], there is no disconnect() method required for [[Voxel::Downloader]]. When a [[Voxel::Downloader]] instance goes out of scope, it gets automatically destroyed.
 
 ```c++
 Vector<DevicePtr> devices = sys.getProgrammableDevices();
