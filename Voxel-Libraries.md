@@ -26,9 +26,10 @@ The primary components in Voxel library as follows:
 7. [[Voxel::DeviceScanner]] classes
 8. [[Voxel::Downloader]] classes
 9. [[Voxel::Streamer]] classes
-10. [[Voxel::Programmer]] classes
+10. [[Voxel::RegisterProgrammer]] classes
 11. [[Voxel::Frame]] classes
 12. [[Voxel::FrameStreamReader and Voxel::FrameStreamWriter]] classes
+13. [[Voxel Utility]] classes
 
 ## TI3DToF Library
 TI3DToF library is specific to chipsets of TI. This is not exposed to application developer, but it is used by developers who wish to create board-specific libraries supporting their hardware boards with chipsets of TI. This library does not contain any board-specific classes or structures, but rather it contains logic for handling different chipsets of TI.
