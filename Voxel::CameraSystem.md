@@ -7,7 +7,7 @@
 ## [[Voxel::DepthCamera]] Handling
 It provides simple APIs for scanning for (scan() function), connecting to (connect() function) and disconnecting from (disconnect() function) depth cameras. The following code snippet illustrates use of these functions.
 
-> **IMPORTANT**: Instance of camera system instance should not be deleted before all depth camera instances `connected' by it are disconnected.
+> **IMPORTANT**: Instance of camera system instance should not be deleted before all depth camera instances `connected' by it are disconnected and outside references to those depth camera instances are removed.
 
 ```c++
 .
