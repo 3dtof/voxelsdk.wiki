@@ -102,7 +102,7 @@ When a CameraSystem instance is created, it does the following in its constructo
 1. Look for every '.so' (on Linux) or '.dll' (on Windows) located in VOXEL_LIB_PATH (and standard path of /usr/lib/voxel on Linux).
 2. Check whether its ABI version matches with expected ABI version. If not, discard it.
 3. If yes, create a [[Voxel::DepthCameraLibrary]] instance for it.
-4. Try and create necessary factories - derived non-abstract class instances of [[Voxel::DepthCameraFactory]], [[Voxel::FilterFactory]] and [[Voxel::DownloaderFactory]].
+4. Try and instantiate necessary factories - derived non-abstract class instances of [[Voxel::DepthCameraFactory]], [[Voxel::FilterFactory]] and [[Voxel::DownloaderFactory]].
 5. Maintain list of supported devices and filters which is an aggregate of those from the factory instances.
 
 In case of depth cameras, connect() API internally maintains a list of instantiated depth cameras and disconnect() API removes a depth camera from this list. This mechanism ensures that at most only one instance of depth camera is created per device.
