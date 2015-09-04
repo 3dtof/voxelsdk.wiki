@@ -72,7 +72,7 @@ if(!sys.disconnect(depthCamera)) // Disconnect not successful?
 Please have a look at [https://github.com/3dtof/voxelsdk-examples/tree/master/DepthCapture] for a detailed example.
 
 ## [[Voxel::Filter]] Handling
-[[Voxel::Filter]] provides a simple mechanism for data filtering/processing at various stages of [data pipeline](Voxel::DepthCamera#data-pipeline) of [[Voxel::DepthCamera]]. Each [[Voxel::Filter]] is identified uniquely by a name. Using CameraSystem, one can get list of supported filters by getSupportedFilters() API. For each filter, one can get a description from getFilterDescription() API in CameraSystem. To create a filter, use createFilter() API. Please refer to [[Voxel::DepthCamera]] for ways to use a filter.
+[[Voxel::Filter]] provides a simple mechanism for data filtering/processing at various stages of [[data pipeline|Voxel::DepthCamera#data-pipeline]] of [[Voxel::DepthCamera]]. Each [[Voxel::Filter]] is identified uniquely by a name. Using CameraSystem, one can get list of supported filters by getSupportedFilters() API. For each filter, one can get a description from getFilterDescription() API in CameraSystem. To create a filter, use createFilter() API. Please refer to [[Voxel::DepthCamera]] for ways to use a filter.
 
 > [Voxel::FilterDescription](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1FilterDescription.xhtml) tells which frame types are supported by a given filter. Only supported frame types can be used in createFilter() API for a given filter.
 
@@ -102,7 +102,7 @@ When a CameraSystem instance is created, it does the following in its constructo
 1. Look for every '.so' (on Linux) or '.dll' (on Windows) located in VOXEL_LIB_PATH (and standard path of /usr/lib/voxel on Linux).
 2. Check whether its ABI version matches with expected ABI version. If not, discard it.
 3. If yes, create a [[Voxel::DepthCameraLibrary]] instance for it.
-4. Try and instantiate necessary factories - derived non-abstract class instances of [[Voxel::DepthCameraFactory]], [[Voxel::FilterFactory]] and [[Voxel::DownloaderFactory]], using the [[Voxel::DepthCameraLibrary]] instance created in previous step.
+4. Try and instantiate necessary factories - derived non-abstract class instances of [[Voxel::DepthCameraFactory]], [[Voxel::FilterFactory|Voxel::Filter#Voxel::FilterFactory]] and [[Voxel::DownloaderFactory|Voxel::Downloader#Voxel::DownloaderFactory]], using the [[Voxel::DepthCameraLibrary]] instance created in previous step.
 5. Maintain list of supported devices and filters which is an aggregate of those from the factory instances.
 
 In case of depth cameras, connect() API internally maintains a list of instantiated depth cameras and disconnect() API removes a depth camera from this list. This mechanism ensures that at most only one instance of depth camera is created per device.
