@@ -55,6 +55,7 @@ Once the source code is download, you can use CMake to configure and build as fo
 cd voxel-sdk
 mkdir build
 cd build
+set CMAKE_PREFIX_PATH=%CWD%;%CMAKE_PREFIX_PATH%
 cmake-gui ..
 ```
 
@@ -66,7 +67,7 @@ This will open a GUI with multiple options.
 4. Run configure again.
 5. If it could not find Boost, add entry 'BOOST_LIBRARYDIR' of type 'PATH' and set it to `C:/Program Files/PCL-1.7.2/3rdParty/Boost/lib64-msvc-12.0` Also, set 'BOOST_INCLUDEDIR' of type 'PATH' to `C:/Program Files/PCL-1.7.2/3rdParty/Boost`
 6. Run configure again
-7. If it could not find VTK, set 'CMAKE_PREFIX_PATH' to `C:/Program Files/PCL-1.7.2/3rdParty/VTK/lib/cmake/vtk-6.1`
+7. If it could not find VTK, add to 'CMAKE_PREFIX_PATH', folder path `C:/Program Files/PCL-1.7.2/3rdParty/VTK/lib/cmake/vtk-6.1`
 8. Run configure again
 9. If it could not find Qt, set 'Qt5Widgets_DIR' to `C:/Qt/Qt5.4.0/5.4/msvc2013_64/lib/cmake/Qt5Widgets` assuming you have installed Qt5 in `C:/Qt/Qt5.4.0`
 10. Run configure again. Now it should succeed.
