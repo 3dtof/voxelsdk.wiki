@@ -10,13 +10,13 @@ Apart from the pre-requisites mentioned in [[Installation on Linux]], you need t
 
 All the above should be easy to install via apt-get.
 
-```
+```bash
 sudo apt-get install cmake git g++
 ```
 
 WARNING: It is recommended to not install DEB packages if you are building from source and using Voxel SDK. If DEB packages are already installed please uninstall them by running the following command -
 
-```
+```bash
 sudo dpkg -P libvoxel libvoxel-dev libvoxel-python libvoxel-pcl libvoxel-pcl-dev libvoxel-test libti3dtof libti3dtof-dev libvoxel-apps
 ```
 
@@ -30,13 +30,13 @@ There are two optional pre-requisites,
 
 To install doxygen and graphviz, please run
 
-```
+```bash
 sudo apt-get install doxygen graphviz
 ```
 
 To install SWIG (>= 3.0), please run
 
-```
+```bash
 sudo apt-add-repository ppa:hlprasu/swig-trusty-backports
 sudo apt-get install swig3.0*
 sudo ln -s /usr/bin/swig{3.0,}
@@ -48,7 +48,7 @@ If you do not have SWIG installed, then while configuring libvoxel, you will get
 
 To download the voxel-SDK run:
 
-```
+```bash
 git clone https://github.com/3dtof/voxelsdk.git
 ```
 This will checkout the source code of the core SDK as well as other components.
@@ -65,17 +65,18 @@ The repository has 5 subfolders:
 
 Once the source code is downloaded, you can use CMake to build the code as follows -
 
-```
+```bash
 cd voxel-sdk
 mkdir build
 cd build
+export CMAKE_PREFIX_PATH=$PWD:$CMAKE_PREFIX_PATH
 cmake -DCMAKE_BUILD_TYPE=Release ..
 make -j2
 ```
  
 This would build the code in release mode. If you require debug build, do
 
-```
+```bash
 cmake -DCMAKE_BUILD_TYPE=Debug ..
 make -j2
 ```
@@ -96,7 +97,7 @@ Installation is not necessary to use or modify the Voxel SDK.
 
 After successful build, you can simply run the following command by being in 'voxel-sdk/build' to install directly,
 
-```
+```bash
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ..
 sudo make install
 ```
@@ -111,13 +112,13 @@ Creation of installation packages is not necessary to use or modify the Voxel SD
 
 To create DEB packages, please ensure that 'dpkg-dev' is already installed. If not, run
 
-```
+```bash
 sudo apt-get install dpkg-dev
 ```
 
 Now, run the following command by being in the 'voxel-sdk/build' directory.
 
-```
+```bash
 . make_deb.sh
 ```
 
