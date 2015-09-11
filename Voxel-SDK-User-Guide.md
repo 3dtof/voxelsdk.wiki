@@ -9,7 +9,7 @@ This section provides a detailed documentation about Voxel SDK. Also, this expla
 
 ## First Example: Capture from Depth Camera
 
-We will use CMake build system in this example. Please install all pre-requisites as mentioned in ([[Build from source on Windows]]) for Windows environment and ([[Build from source on Linux]]) for Linux environment.
+We will use CMake build system in this example. Please install all pre-requisites as mentioned in ([[Build from source on Windows]]) for Windows environment and ([[Build from source on Linux]]) for Linux environment. To get the full example, download the latest version of DepthCapture example from https://github.com/3dtof/voxelsdk-examples/releases.
 
 * First, let's create a directory 'DepthCapture'. 
 * Now, let's define a CMake project in CMakeLists.txt,
@@ -140,7 +140,6 @@ Return value is a boolean indicating whether capture started or not.
   depthCamera->stop();
 ```
 
-To get the full example, download the latest version from [https://github.com/3dtof/voxelsdk-examples/releases].
 
 ### Build this Example
 
