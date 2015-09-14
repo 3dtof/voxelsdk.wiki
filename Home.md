@@ -20,8 +20,3 @@ The usage of Voxel-SDK is explained in the following links
 Developer's Guide is meant for those who wish to add support for depth cameras, or modify existing Voxel support libraries for depth cameras.
 
 * [[Voxel Camera Developer Guide]]
-
-## SDK Developer's Guide
-
-SDK Developer's Guide is meant for those who wish to know the internals of the SDK, maintain or modify the core SDK.
-* [[Voxel SDK Developer Guide]]
