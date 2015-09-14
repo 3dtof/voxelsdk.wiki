@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 Voxel SDK consists of three primary types of components
 
 1. [[Voxel Libraries]]
@@ -9,5 +7,35 @@ Voxel SDK consists of three primary types of components
 ## Environment Variables
 
 ## Coding Conventions
+See API documentation [here](http://3dtof.github.io/voxelsdk-doc/index.xhtml) for coding conventions.
 
 ## Python bindings
+We use [SWIG](http://www.swig.org/) to generate Python bindings for the Voxel library. Note that the Python bindings are only for the Voxel library and not TI3DToF library or other board-specific libraries.
+
+All classes in the Voxel library are available by doing
+```python
+import Voxel
+```
+For instance, one can do
+```python
+import Voxel
+sys = Voxel.CameraSystem()
+devices = sys.scan()
+
+for d in devices:
+  print d.id()
+```
+to scan for all the devices and print their IDs. To connect to the first detected depth camera,
+```python
+import Voxel
+import sys
+
+camsys = Voxel.CameraSystem()
+devices = camsys.scan()
+
+if len(devices) == 0:
+  sys.exit(1)
+
+depthCamera = camsys.connect(devices[0])
+print 'DepthCamera ID = ', depthCamera.id()
+```
