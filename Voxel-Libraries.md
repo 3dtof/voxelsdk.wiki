@@ -43,4 +43,4 @@ Voxel support libraries are usually board specific. They expose one or more APIs
 
 In the diagram above, we show an example support library for Voxel-A board, which consists of [Voxel::TI::Voxel14CameraFactory](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1TI_1_1Voxel14CameraFactory.xhtml) which can instantiate [Voxel::TI::Voxel14Camera](http://3dtof.github.io/voxelsdk-doc/classVoxel_1_1TI_1_1Voxel14Camera.xhtml).
 
-A detailed explanation is given [here](Voxel Camera Developer Guide) taking Tintin CDK as an example.
+An explanation of the steps involved in creating a support library is given [here](Voxel Camera Developer Guide) taking Tintin CDK as an example.
