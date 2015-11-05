@@ -91,21 +91,6 @@ To run from built source, you need to set a few environment variables, mentioned
 
 In the above, `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step.
 
-## Installation
-
-Installation is not necessary to use or modify the Voxel SDK.
-
-After successful build, you can simply run the following command by being in 'voxel-sdk/build' to install directly,
-
-```bash
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ..
-sudo make install
-```
-
-It is recommended to use the binary DEB packages if you want to install.
-
-WARNING: If you are installing as explained here, make sure that you have not installed DEB packages. If not, please uninstall them first and then install from source.
-
 ## Create Installable Packages
 
 Creation of installation packages is not necessary to use or modify the Voxel SDK.
@@ -116,10 +101,12 @@ To create DEB packages, please ensure that 'dpkg-dev' is already installed. If n
 sudo apt-get install dpkg-dev
 ```
 
-Now, run the following command by being in the 'voxel-sdk/build' directory.
+Now, run the following command by being in the 'voxel-sdk' directory.
 
 ```bash
-. make_deb.sh
+./build-all-deb.sh 0.5.7
 ```
 
-This would create DEB packages in the 'voxel-sdk/build' directory.
+Here, replace 0.5.7, to correspond to the version (major.minor.patch) of voxel-sdk being built. See voxel-sdk/CMakeLists.txt and get the version number.
+
+This would create DEB packages in the 'packages' directory outside the 'voxel-sdk' directory.
