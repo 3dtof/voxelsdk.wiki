@@ -107,6 +107,6 @@ Now, run the following command by being in the 'voxel-sdk' directory.
 ./build-all-deb.sh 0.5.7
 ```
 
-Here, replace 0.5.7, to correspond to the version (major.minor.patch) of voxel-sdk being built. See voxel-sdk/CMakeLists.txt and get the version number.
+Here, replace 0.5.7, to correspond to the version (major.minor.patch) of Voxel SDK being built. See voxel-sdk/CMakeLists.txt and get the version number.
 
 This would create DEB packages in the 'packages' directory outside the 'voxel-sdk' directory.
