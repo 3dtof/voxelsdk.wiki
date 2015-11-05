@@ -98,46 +98,6 @@ In the above,
 1. `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step. 
 2. `<Config>` needs to be replaced with the configuration used for compilation, e.g.: Release, RelWithDebInfo
 
-## Installation
-
-Installation is not necessary if you want to use or modify the SDK.
-
-After successful build, you can simply run the following command by being in the 'build' directory, to install directly.
-
-```
-cmake --build . --target INSTALL --config <Config>
-```
-
-In visual studio, build 'INSTALL' project for similar effect. In the above command, replace <Config> with 'Release' to install release build, and use 'RelWithDebInfo' if you indent to use it for debugging.
-
-This would install to `C:\Program Files\Voxel`
-
-NOTE: For this work, you need run the command prompt/visual studio with administrator privileges.
-
-WARNING: If you are installing as explained here, make sure that you have not installed using the binary installer. If not, please uninstall it first and then install from source.
-
-The following steps need to be taken manually for installation from source to be usable -
-
-1. Please manually copy
-
-```
-C:\Program Files\Voxel\lib\voxel\libti3dtof.dll ->  C:\Program Files\VoxelCommon\lib
-C:\Program Files\Voxel\lib\voxel\libti3dtof.lib ->  C:\Program Files\VoxelCommon\lib
-C:\Program Files\Voxel\lib\voxel\OPT9220A.dml -> C:\Program Files\VoxelCommon\conf
-C:\Program Files\Voxel\lib\voxel\OPT9220_0v27.fw -> C:\Program Files\VoxelCommon\fw
-C:\Program Files\Voxel\lib\voxel\OPT9221.dml -> C:\Program Files\VoxelCommon\conf
-C:\Program Files\Voxel\lib\voxel\OPT9221_0v6.tip -> C:\Program Files\VoxelCommon\fw
-```
-
-2. Set PATH in your environment variables (user or system or local command prompt), to include the following -
-
-```
-C:\Program Files\PCL 1.7.2\bin
-C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin
-C:\Qt\Qt5.4.0\5.4\msvc2013_win64\bin
-C:\Program Files\Voxel\bin
-C:\Program Files\Voxel\lib
-```
 
 ## Create Installable Packages
 
