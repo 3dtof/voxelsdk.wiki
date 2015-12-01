@@ -1,4 +1,4 @@
-Voxel-SDK currently supports Ubuntu 14.04 LTS. The binaries provided below are only for 64-bit installation of Ubuntu 14.04 LTS. However, one can compile Voxel-SDK for 32-bit Ubuntu 14.04 LTS and get it working by following instructions given in [[Build from source on Linux]]
+Voxel-SDK currently supports Ubuntu 14.04 LTS. The binaries provided below are only for 64-bit installation of Ubuntu 14.04 LTS. However, one can compile Voxel-SDK for 32-bit Ubuntu 14.04 LTS and get it working by following instructions given in [[Build from source on Linux]].  Pre-built armhf port of Voxel SDK and PCL-1.7.2 are available at [https://github.com/3dtof/prebuilt].
 
 ## Pre-requisites
 
