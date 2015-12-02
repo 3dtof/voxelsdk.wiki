@@ -90,7 +90,7 @@ export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
 export PYTHONPATH=$VOXEL_SDK_PATH/lib/python2.7:$PYTHONPATH
 ```
 
-In the above, `/path/to/sdk/source/build` needs to be replaced with absolute path of "build" folder within "voxel-sdk" folder cloned from GIT, in the previous step.
+In the above, `/path/to/sdk/source/build` needs to be replaced with absolute path of "build" folder within "voxel-sdk" folder cloned from GIT, in the previous step. Note that PYTHONPATH needs to be set only if you plan to use the Python API of the SDK.
 
 ## Create Installable Packages
 
