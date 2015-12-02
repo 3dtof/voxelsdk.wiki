@@ -78,25 +78,21 @@ This will open a GUI with multiple options.
 
 To run from compiled code as is, then you need to set a few environment variables in user/system (see [http://www.computerhope.com/issues/ch000549.htm]) or locally in the prompt or program where you intend to run an SDK program. To set environment variable in local command prompt, see [http://ss64.com/nt/set.html]. To set environment variable in Visual Studio to run an SDK program, see [http://stackoverflow.com/questions/14520786/visual-c-define-multiple-environment-variables-for-debug]. Due to a bug, in Visual Studio 2013, after you have set the required environment variables, you need to close the Visual studio and edit the ".user" file corresponding to the target, and replace all newlines within <LocalDebuggingEnvironment></LocalDebuggingEnvironment> with `&#xd;&#xa;`.
 
-The following environment variables need to be set
+The following environment variables need to be set:
 
-1. Set PATH to include the following at the beginning - 
-
+* Set PATH to include the following at the beginning - 
 ```
 C:\Program Files\PCL 1.7.2\bin
 C:\Program Files\PCL 1.7.2\3rdParty\VTK\bin
 C:\Qt\Qt5.4.0\5.4\msvc2013_win64\bin
-<path_to_voxel_sdk_folder>\build\Voxel\<Config>
-<path_to_voxel_sdk_folder>\build\Voxel\<Config>
+<path_to_voxel_sdk_folder>\build\bin
+<path_to_voxel_sdk_folder>\build\lib
 ```
-2. Set VOXEL_FW_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\<Config>`
-3. Set VOXEL_CONF_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\<Config>`
-4. Set VOXEL_LIB_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\<Config>`
+* Set VOXEL_SDK_PATH to `<path_to_voxel_sdk_folder>\build`
 
-In the above,
+* Set PYTHONPATH to include `<path_to_voxel_sdk_folder>\build\lib\python2.7` at the beginning. This is necessary only if you plan to use the Python API of the SDK.
 
-1. `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step. 
-2. `<Config>` needs to be replaced with the configuration used for compilation, e.g.: Release, RelWithDebInfo
+In the above, `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step.
 
 
 ## Create Installable Packages
