@@ -84,12 +84,13 @@ make -j2
 ## Running from source
 
 To run from built source, you need to set a few environment variables, mentioned below.
+```bash
+export VOXEL_SDK_PATH=/path/to/sdk/source/build
+export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
+export PYTHONPATH=$VOXEL_SDK_PATH/lib/python2.7:$PYTHONPATH
+```
 
-1. Set VOXEL_FW_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
-2. Set VOXEL_CONF_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
-3. Set VOXEL_LIB_PATH to `<path_to_voxel_sdk_folder>\build\TI3DToF\ `
-
-In the above, `<path_to_voxel_sdk_folder>` needs to be replaced with absolute path of "voxel-sdk" folder cloned from GIT, in the previous step.
+In the above, `/path/to/sdk/source/build` needs to be replaced with absolute path of "build" folder within "voxel-sdk" folder cloned from GIT, in the previous step.
 
 ## Create Installable Packages
 
