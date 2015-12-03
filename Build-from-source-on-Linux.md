@@ -4,15 +4,25 @@ This section explains the procedure to compile Voxel-SDK from source on Ubuntu 1
 
 Apart from the pre-requisites mentioned in [[Installation on Linux]], you need to install the following -
 
-1. CMake
+1. CMake 2.8.13 or later.
 2. Git
 3. G++ 4.8 or later
 
-All the above should be easy to install via apt-get.
+For Git and G++, do the following -
 
 ```bash
-sudo apt-get install cmake git g++
+sudo apt-get install git g++
 ```
+
+For cmake, do the following -
+```bash
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:george-edison55/cmake-3.x
+sudo apt-get update
+sudo apt-get install cmake
+```
+
+This will install CMake 3.2 version.
 
 WARNING: It is recommended to not install DEB packages if you are building from source and using Voxel SDK. If DEB packages are already installed please uninstall them by running the following command -
 
