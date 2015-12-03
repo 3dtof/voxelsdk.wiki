@@ -17,7 +17,7 @@ sudo apt-get install cmake git g++
 WARNING: It is recommended to not install DEB packages if you are building from source and using Voxel SDK. If DEB packages are already installed please uninstall them by running the following command -
 
 ```bash
-sudo dpkg -P libvoxel libvoxel-dev libvoxel-python libvoxel-pcl libvoxel-pcl-dev libvoxel-test libti3dtof libti3dtof-dev libvoxel-apps
+sudo dpkg -P libvoxel libvoxel-dev libvoxel-python libvoxel-pcl libvoxel-pcl-dev libvoxel-test libti3dtof libti3dtof-dev libvoxel-apps libvoxel-util
 ```
 
 ### Optional Pre-requisites
