@@ -12,6 +12,7 @@ Voxel-SDK is currently verified to run on Linux and Windows platforms. List of s
 The usage of Voxel-SDK is explained in the following links
 * [[Voxel CLI]]
 * [[Voxel SDK User Guide]]
+* [[Voxel SDK Calibration Guide]]
 * [[Voxel SDK Architecture]]
 * [Voxel SDK API](http://3dtof.github.io/voxelsdk-doc/index.xhtml)
 
