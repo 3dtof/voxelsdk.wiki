@@ -4,7 +4,37 @@ Each such calibration is clubbed with defining parameters in the form of configu
 
 The companion "Voxel Viewer" software of Voxel SDK, provides a graphical step-by-step procedure to perform the complete calibration for TI's depth cameras. In what follows, we will describe the calibration in detail so that an SDK user may perform the calibration manually or using Voxel SDK directly.
 
-Various types of calibration to be performed for a TI's depth camera.
+# Supported Calibrations
+In order to get information about what calibrations are supported by a particular depth camera, you can use SDK as follows (apart from guessing by looking at default camera profile configuration files :)). The code snippet below simply prints all the calibration information. One could in principal use this do programmatic decisions. In fact, this information is used by the companion "Voxel Viewer" to perform calibration and write camera profiles.
+
+```c++
+using namespace Voxel;
+.
+.
+.
+DepthCameraPtr depthCamera = cameraSystem.connect(device);
+
+const Map<String, CalibrationInformation> &info = depthCamera->configFile->getCalibrationInformation();
+
+for(auto &e: info)
+{
+   std::cout << std::endl << "=================" << std::endl;
+   std::cout << "Calibration name = " << e.second.name << " with id = " << e.second.id << std::endl;
+   
+   std::cout << "Defining parameters = ";
+   for(auto &d: e.second.definingParameters)
+     std::cout << d << " ";
+   std::cout << std::endl;
+
+   std::cout << "Calibration parameters = ";
+   for(auto &c: e.second.calibrationParameters)
+     std::cout << c << " ";
+   std::cout << std::endl;
+}
+```
+
+# Types of Calibration
+Various types of calibration to be performed typically for a TI's depth camera are listed below.
 
 1. [[Lens Calibration]]
 2. [[Frequency Calibration]]
