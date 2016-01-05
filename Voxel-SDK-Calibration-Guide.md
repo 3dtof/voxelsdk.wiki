@@ -14,7 +14,7 @@ using namespace Voxel;
 .
 DepthCameraPtr depthCamera = cameraSystem.connect(device);
 
-const Map<String, CalibrationInformation> &info = depthCamera->configFile->getCalibrationInformation();
+const Map<String, CalibrationInformation> &info = depthCamera->configFile.getCalibrationInformation();
 
 for(auto &e: info)
 {
