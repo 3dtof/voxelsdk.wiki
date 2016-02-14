@@ -111,7 +111,7 @@ This consists of four possible sections
 4. Row-ordered per-pixel phase offsets as signed short integers (16-bit)
 ```
 
-Voxel SDK consists of a test tool '[[CameraSystemConfigTest Tool]]' which can be used to manipulate from command-line, these camera profiles for a depth camera.
+[[Voxel CLI]] which is the command-line tool for Voxel SDK, consists of a set of commands to handle camera profiles. Please have a look at the "Camera Profile Handling" section shown when you type 'help' in the VoxelCLI prompt. Apart from that, Voxel SDK consists of a test tool '[[CameraSystemConfigTest Tool]]' which can be used to manipulate from command-line again, these camera profiles for a depth camera.
 
 # DML file
 DML file which follows XML syntax, is a way by which all parameters valid for a depth camera are specified.
