@@ -13,7 +13,7 @@ In order to correct cross-talk, the generated 2D array of values needs to be pos
 Assuming that the 2D array of sensors is uniform, the simplest way to estimate cross-talk would be generate an impulse in amplitude by a pointed source. Since most of the ToF sensor boards inherently have either an LED or laser, one can use that with a mirror to generated an impulse in amplitude. The steps in detail are as follows:
 
 1. Project a pointed source into the sensor (with mirror if from the same board) and hold it and sensor steady.
-2. Capture amplitude and phase for a sufficiently large number of frames and take complex average per pixel. Amplitude along with phase can be treated as a complex number - ![](http://mathurl.com/j5ew7hf.png), where ![](http://mathurl.com/render.cgi?%5Cinlinemode%20a_%7Bx%2C%20y%7D%5Cnocache) and ![](http://mathurl.com/render.cgi?%5Cinlinemode%20p_%7Bx%2C%20y%7D%5Cnocache) are the amplitude and phase at pixel (x, y), and ![](http://mathurl.com/render.cgi?%5Cinlinemode%20p_m%5Cnocache) is the maximum phase value for any pixel. 
+2. Capture amplitude and phase for a sufficiently large number of frames and take complex average per pixel. Amplitude along with phase can be treated as a complex number - ![](http://mathurl.com/j5ew7hf.png), where ![](http://mathurl.com/hyzedc2.png) and ![](http://mathurl.com/h8b4fuo.png) are the amplitude and phase at pixel (x, y), and ![](http://mathurl.com/hrh7yqe.png) is the maximum phase value for any pixel. 
 3. Extract impulse response using the complex per pixel average.
 4. Compute cross-talk as multiplicative inverse (in frequency domain) of the impulse response.
 
