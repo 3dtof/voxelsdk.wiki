@@ -48,7 +48,7 @@ To install SWIG (>= 3.0), please run
 
 ```bash
 sudo apt-add-repository ppa:hlprasu/swig-trusty-backports
-sudo apt-get install swig3.0*
+sudo apt-get install swig3.0* python-dev
 sudo ln -s /usr/bin/swig{3.0,}
 ```
 
