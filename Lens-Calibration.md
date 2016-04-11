@@ -1,4 +1,4 @@
-Lens calibration is required to correct optical distortion caused because of lens. [See here for details](https://en.wikipedia.org/wiki/Distortion_(optics)). Note that this primarily causes distortion in X-Y coordinates of resulting 3D points from depth camera, and it does not affect Z coordinates.
+Lens calibration is required to correct optical distortion caused because of lens. [See here for details](https://en.wikipedia.org/wiki/Distortion_(optics)). Note that this primarily causes distortion in X-Y-Z coordinates of resulting 3D points from depth camera, and it does not affect R (radial distance measured).
 
 ## About Lens Distortion
 As given in equations [here](https://en.wikipedia.org/wiki/Distortion_(optics)#Software_correction), optical distortion is modeled using coefficients k1, k2, k3, ..., and p1, p2, p3, ... As a reasonable approximation we will assume k4 = k5 = ... = 0 and p3 = p4 = ... = 0, and compute values for k1, k2, k3, p1 and p2.
