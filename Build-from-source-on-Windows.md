@@ -6,7 +6,7 @@ Apart from the pre-requisites mentioned in [[Installation on Windows]], you need
 
 1. CMake - Download and install from [http://www.cmake.org/download/]
 2. Git - Download and install from [http://git-scm.com/download/win]
-3. Visual Studio 2013 Express Edition - Download and install from [http://go.microsoft.com/?linkid=9832256]. You'll to sign-in with a Microsoft account to download this.
+3. Visual Studio 2013 Express Edition or better - Download and install from [http://go.microsoft.com/?linkid=9832256]. You'll to sign-in with a Microsoft account to download this. Make sure you also install Update 4 or later.
 4. CyAPI header and library from Cypress. Download Cypress SuiteUSB 3.4 from here file [http://www.cypress.com/?rID=34870]. You might need to register to download this ZIP file. Inside it, find CyAPI.h and CyAPI.lib and copy it to voxel-sdk/Voxel/ folder, to be download later in the next section. CyAPI.lib needs to be of appropriate architecture (64-bit/32-bit)
 
 WARNING: If you have any version of Voxel-SDK installed, kindly uninstall using the 'Programs and Features' option from your Windows Control Panel. Otherwise, it will interfere with the build.
