@@ -107,7 +107,7 @@ cd ../TI3DToF/boards/<board name>/
 sudo cp 72-<board name>.rules /etc/udev/rules.d/
 sudo udevadm control --reload
 ```
-Replace <board name> with the name of the board that you want to use (if you're using the Tintin CDK, use TintinCDK in place of <board name>). 
+Replace board name with the name of the board that you want to use (if you're using the Tintin CDK, use TintinCDK in place of board name). 
 
 ## Create Installable Packages
 
