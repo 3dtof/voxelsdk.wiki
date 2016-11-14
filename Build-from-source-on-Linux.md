@@ -99,6 +99,8 @@ export VOXEL_SDK_PATH=/path/to/sdk/source/build
 export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
 export PYTHONPATH=$VOXEL_SDK_PATH/lib/python2.7:$PYTHONPATH
 ```
+In the above, `/path/to/sdk/source/build` needs to be replaced with absolute path of "build" folder within "voxel-sdk" folder cloned from GIT, in the previous step. Note that PYTHONPATH needs to be set only if you plan to use the Python API of the SDK.
+
 For each board, you need to copy the .rules file to etc/udev/rules.d. If you are presently in the build directory, use the following:
 ```bash
 cd ../TI3DToF/boards/<board name>/
@@ -106,9 +108,6 @@ sudo cp 72-<board name>.rules /etc/udev/rules.d/
 sudo udevadm control --reload
 ```
 Here, the board name is the name of the board that you want to use (if you're using the Tintin CDK, use TintinCDK as the board name). 
-
-
-In the above, `/path/to/sdk/source/build` needs to be replaced with absolute path of "build" folder within "voxel-sdk" folder cloned from GIT, in the previous step. Note that PYTHONPATH needs to be set only if you plan to use the Python API of the SDK.
 
 ## Create Installable Packages
 
