@@ -14,6 +14,7 @@ To install PCL-1.7.2, on Ubuntu, follow instructions given in [http://www.pointc
     sudo apt-get install libpcl-all
 
 To install libudev and libusb related dependencies, run the following command in a terminal:
+
     sudo apt-get install libusb-1.0-0-dev libudev-dev linux-libc-dev
 
 ## Voxel-SDK
