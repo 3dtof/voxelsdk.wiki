@@ -1,4 +1,5 @@
-This wiki provides information about how to use Voxel-SDK and associated libraries, for handling depth cameras.
+This wiki provides information about how to use Voxel-SDK and associated libraries, for handling depth cameras. For information about TI 3D time-of-flight solutions, please visit [their link](http://3dtof.github.io/voxelsdk-doc/index.xhtml).
+
 
 ## Installation
 
