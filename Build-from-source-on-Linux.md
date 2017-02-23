@@ -109,6 +109,20 @@ sudo udevadm control --reload
 ```
 Replace board name with the name of the board that you want to use (if you're using the Tintin CDK, use TintinCDK in place of board name). 
 
+
+## Running from installation
+From the build directory, to install, do 
+```bash
+make install
+```
+You should be able to notice that /usr/local got populated with the appropriate files. To run from installation, you need to set a few environment variables, mentioned below.
+```bash
+export VOXEL_SDK_PATH=/usr/local #This is the default installation path
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VOXEL_SDK_PATH/lib
+export PYTHONPATH=$VOXEL_SDK_PATH/lib/python2.7:$PYTHONPATH
+export PATH=$VOXEL_SDK_PATH/bin:$PATH
+```
+
 ## Create Installable Packages
 
 Creation of installation packages is not necessary to use or modify the Voxel SDK.
