@@ -5,8 +5,8 @@ This wiki provides information about how to use Voxel-SDK and associated librari
 
 Voxel-SDK is currently verified to run on Linux and Windows platforms. List of specific variants/versions supported can be found in links below.
 
-* [Installation-on-Linux](Installation on Linux)
-* [Installation-on-Windows](Installation on Windows)
+* [Installation on Linux](https://github.com/3dtof/voxelsdk/wiki/Installation-on-Linux)
+* [Installation on Window](https://github.com/3dtof/voxelsdk/wiki/Installation-on-Window)
 
 ## User's Guide
 
