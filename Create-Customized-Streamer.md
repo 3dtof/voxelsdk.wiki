@@ -1,7 +1,9 @@
 ##Introduction
+
 The purpose of this wiki is to describe how to subclass Streamer to capture from different input port (e.g., SPI).  Streamer is a C++ class that functions as data source inside Voxel SDK.  
 
 ##USBulkStreamer and UVCStreamer
+
 `USBBulkStreamer` and `UVCStreamer` are two sub-classes of Streamer implementing streaming through USB bulk endpoints and USB Video Class (UVC) protocol, respectively. USBBulkStreamer is used by OPT8241-CDK-EVM and OPT8320-CDK-EVM, as both use Cypress FX2 to convert DVP data stream into data packets that transfers to the host over USB bulk endpoint.  `libusb`, an open-source library that exports endpoint APIs to user land application, is required.  `libusb` is usually installed using your Linux distribution's package manager.  For example, to install `libusb` on Ubuntu, do:
 
      `sudo apt-get install libusb-1.0`
