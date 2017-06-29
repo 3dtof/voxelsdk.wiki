@@ -1,6 +1,6 @@
 ## Introduction
 
-The purpose of this wiki is to describe how to subclass Streamer to capture from different input port (e.g., SPI).  Streamer is a C++ class that functions as data source inside Voxel SDK.  
+Streamer is a C++ class that functions as data source inside Voxel SDK. The section describes how to create a customized Streamer to capture from different input port (e.g., SPI).  
 
 ## USBulkStreamer and UVCStreamer
 
