@@ -24,3 +24,14 @@ In Voxelk SDK, `USBBulkStreamer` and `UVCStreamer` are two `Streamer` sub-classe
 
 `UVCStreamer` is required if you are using [RTS5825](http://www.realtek.com.tw/products/productsView.aspx?Langid=1&PFid=44&Level=4&Conn=3&ProdID=347), which transfers data coming out of DVP to the host using the standard UVC protocol. Most Linux distribution has UVC support built-in as part of the kernel, so no additional kernel driver is necessary.  UVC camera should just enumerates as a device under the device tree: such as `/dev/video0`.
 
+## Creating a SPIStreamer
+
+Now let's see how one could approach at implementing a Streamer subclass called `SPIStreamer` to streams from SPI port. OPT8241-CDK-EVM and OPT8320-CDK-EVM both streams over SPI to the host, with the host being the SPI slave.  The control plane for both OPT8241-CDK-EVM and OPT8320-CDK-EVM is through I2C.
+
+Physical implementation of SPI can vary greatly in embedded systems.  Linux kernel driver however, unifies the implementation under a common device framework that ultimately has the SPI ports manifest under the /dev directory as something like this:
+
+     /dev # ls -al /dev/spi*
+     crw-rw----    1 root     root     153,   0 Jan  1 00:20 /dev/spidev1.0
+     crw-rw----    1 root     root     153,   1 Jan  1 00:20 /dev/spidev1.2
+
+The above lines are taken from an [online example.](https://armbedded.taskit.de/node/318).  Depending on your specific hardware platform and kernel driver implementation, the naming and major/minor versioning may be different.  Once SPI becomes accessible through the device enumeration like above, one can `open()`, `close()` these ports, and `read()` from and `write()` to them, as the [example](https://armbedded.taskit.de/node/318) shows.
