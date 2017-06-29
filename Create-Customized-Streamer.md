@@ -106,4 +106,9 @@ To create the SPIStreamer class, first create SPIStreamer.h to look like this:
 
 Now, edit `SPIStreamer.cpp` to filling the functions as required to operate SPI using `open()`, `close()`, `read()`, `write()` and `ioctl()` implement the required methods. Consult [this file](https://github.com/3dtof/voxelsdk/blob/master/Voxel/VideoMode.h) to understand VideoMode.
 
+## Raw Frame Format
+
+The raw data that comes across depends on the output format selected.  For OPT8241-CDK-EVM and OPT8320-CDK-EVM, they natively output in DVP mode (parallel), then the parallel data is converted to USB packets.  If SPI is used, the data will come out serially. Consult [OPT9221 data sheet](http://www.ti.com/lit/ds/symlink/opt9221.pdf), section 7.3.4.3.4 for detail.
+
+
 
