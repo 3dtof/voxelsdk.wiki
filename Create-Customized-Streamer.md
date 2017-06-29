@@ -1,6 +1,12 @@
 ## Introduction
 
-Streamer is a C++ class that functions as data source inside Voxel SDK. The section describes how to create a customized Streamer to capture from a new input device currently unsupported in Voxel SDK, e.g., SPI.
+Streamer is a C++ class that functions as data source inside Voxel SDK. The section describes how to create a customized Streamer to capture from a new input device currently unsupported in Voxel SDK.  For OPT8320-CDK-EVM and OPT8241-CDK-EVM, the possible data flow include:
+
+   application <-- Rest of VoxelSDK <-- UVCStreamer <-- /dev/video  <-- UVC  <-- OPT8320 RTS5825
+
+   application <-- Rest of VoxelSDK <-- USBBulkStreamer <-- libusb <-- usbio  <--  OPT8320 FX2
+
+   application <-- Rest of VoxelSDK <-- SPIStreamer <--  /dev/spi <-- spi HW <-- OPT8320
 
 ## Streamer Interface
 
