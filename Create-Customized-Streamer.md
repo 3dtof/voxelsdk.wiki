@@ -1,6 +1,6 @@
 ## Introduction
 
-Streamer is a C++ class that functions as data source inside Voxel SDK. The section describes how to create a customized Streamer to capture from different input port (e.g., SPI).  
+Streamer is a C++ class that functions as data source inside Voxel SDK. The section describes how to create a customized Streamer to capture from a new input device currently unsupported in Voxel SDK, e.g., SPI.
 
 ## Streamer Interface
 
