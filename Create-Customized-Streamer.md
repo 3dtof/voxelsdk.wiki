@@ -34,7 +34,7 @@ Physical implementation of SPI can vary greatly in embedded systems.  Linux kern
      crw-rw----    1 root     root     153,   0 Jan  1 00:20 /dev/spidev1.0
      crw-rw----    1 root     root     153,   1 Jan  1 00:20 /dev/spidev1.2
 
-The above lines are taken from an [online example.](https://armbedded.taskit.de/node/318).  Depending on your specific hardware platform and kernel driver implementation, the naming and major/minor versioning may be different.  Once SPI becomes accessible through the device enumeration like above, one can `open()`, `close()` these ports, and `read()` from and `write()` to them, as the [example](https://armbedded.taskit.de/node/318) shows.
+The above lines are taken from an [online example.](https://armbedded.taskit.de/node/318).  Depending on your specific hardware platform and kernel driver implementation, the naming and major/minor versioning may be different.  Once SPI becomes accessible through the device enumeration like above, one can `open()`, `close()` these ports, use `ioctl()` to control these ports, and `read()` from and `write()` to them, as the [example](https://armbedded.taskit.de/node/318) shows.
 
 To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp, so that they look like this:
 
@@ -47,8 +47,17 @@ To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp,
      #ifndef SPI_STREAMER_H
      #define SPI_STREAMER_H
 
+     // Include whatever you need to here....
+     #include <stdint.h>
+     #include <unistd.h>
+     #include <stdio.h>
+     #include <stdlib.h>
+     #include <getopt.h>
+     #include <fcntl.h>
+     #include <sys/ioctl.h>
+     #include <linux/types.h>
+     #include <linux/spi/spidev.h>
      #include <Streamer.h>
-     #include "USBIO.h"
 
      namespace Voxel
      {
@@ -88,6 +97,6 @@ To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp,
 
      #endif // USB_BULK_STREAMER_H
 
-and,
+Now, edit `SPIStreamer.cpp` to filling the functions as required to operate SPI using `open()`, `close()`, `read()`, `write()` and `ioctl()` implement the required methods.
 
 
