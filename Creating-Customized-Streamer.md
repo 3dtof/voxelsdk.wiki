@@ -3,7 +3,7 @@ USBBulkStreamer is used by OPT8241-CDK-EVM and OPT8320-CDK-EVM, as both use Cypr
 
      sudo apt-get install libusb-1.0
 
-UVCStreamer is required if you are using RTS5825, which transfers data coming out of DVP to the host using the standard UVC protocol. Most Linux distribution has UVC support built-in as part of the kernel, so no additional kernel driver is necessary.  UVC camera should just enumerates as a device under the device tree: such as /dev/video0.
+UVCStreamer is required if you are using [RTS5825](http://www.realtek.com.tw/products/productsView.aspx?Langid=1&PFid=44&Level=4&Conn=3&ProdID=347), which transfers data coming out of DVP to the host using the standard UVC protocol. Most Linux distribution has UVC support built-in as part of the kernel, so no additional kernel driver is necessary.  UVC camera should just enumerates as a device under the device tree: such as /dev/video0.
 
 The purpose of this wiki is to describe how to subclass Streamer to capture from different input port (e.g., SPI).
 
