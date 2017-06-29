@@ -6,7 +6,7 @@ Streamer is a C++ class that functions as data source inside Voxel SDK. The sect
 
    application <-- Rest of VoxelSDK <-- USBBulkStreamer <-- libusb <-- usbio  <--  OPT8320 FX2
 
-   application <-- Rest of VoxelSDK <-- SPIStreamer <--  /dev/spi <-- spi HW <-- OPT8320 SPI
+where `UVCStreamer` and `USBBulkStreamer` are pre-included in Voxel SDK, both are subclasses of `Streamer`, which we will talk about next.
 
 ## Streamer Interface
 
@@ -33,6 +33,8 @@ In Voxelk SDK, `USBBulkStreamer` and `UVCStreamer` are two `Streamer` sub-classe
 ## Creating a SPIStreamer
 
 Now let's see how one could approach at implementing a Streamer subclass called `SPIStreamer` to streams from SPI port. OPT8241-CDK-EVM and OPT8320-CDK-EVM both streams over SPI to the host, with the host being the SPI slave.  The control plane for both OPT8241-CDK-EVM and OPT8320-CDK-EVM is through I2C.
+
+   application <-- Rest of VoxelSDK <-- SPIStreamer <--  /dev/spi <-- spi HW <-- OPT8320 SPI
 
 Physical implementation of SPI can vary greatly in embedded systems.  Linux kernel driver however, unifies the implementation under a common device framework that ultimately has the SPI ports manifest under the /dev directory as something like this:
 
