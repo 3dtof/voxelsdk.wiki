@@ -108,7 +108,9 @@ Now, edit `SPIStreamer.cpp` to filling the functions as required to operate SPI 
 
 ## Raw Frame Format
 
-The raw data that comes across row by row, over DVP or SPI port, depending user configuration.  For OPT8241-CDK-EVM and OPT8320-CDK-EVM, they default to outputting through DVP (parallel) where data is then converted to USB packets.  If SPI is used, the data will come out serially, but also row by row, with a four '0xFF' sequence separating frames.  Consult [OPT9221 data sheet](http://www.ti.com/lit/ds/symlink/opt9221.pdf), section 7.3.4.3.4 for detail.
+The raw data that comes across row by row, over DVP or SPI port, depending user configuration.  For OPT8241-CDK-EVM and OPT8320-CDK-EVM, they default to outputting through DVP (parallel) where data is then converted to USB packets.  If SPI is used, the data will come out serially, but also row by row, with a four '0xFF' sequence separating frames.  Consult [OPT9221 data sheet](http://www.ti.com/lit/ds/symlink/opt9221.pdf), Section 7.3.4.3.4 for SPI (also called SSI) detail.  
+
+Interpretation of these data bytes depends on the Byte Mode selected.  There are 4-byte and 2-byte mode. The details are document in Section 7.3.4.1.1 and 7.3.4.1.2.
 
 
 
