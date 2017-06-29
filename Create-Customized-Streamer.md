@@ -35,3 +35,59 @@ Physical implementation of SPI can vary greatly in embedded systems.  Linux kern
      crw-rw----    1 root     root     153,   1 Jan  1 00:20 /dev/spidev1.2
 
 The above lines are taken from an [online example.](https://armbedded.taskit.de/node/318).  Depending on your specific hardware platform and kernel driver implementation, the naming and major/minor versioning may be different.  Once SPI becomes accessible through the device enumeration like above, one can `open()`, `close()` these ports, and `read()` from and `write()` to them, as the [example](https://armbedded.taskit.de/node/318) shows.
+
+To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp, so that they look like this:
+
+     /*
+      * TI Voxel Lib component.
+      *
+      * Copyright (c) 2014 Texas Instruments Inc.
+      */
+
+     #ifndef SPI_STREAMER_H
+     #define SPI_STREAMER_H
+
+     #include <Streamer.h>
+     #include "USBIO.h"
+
+     namespace Voxel
+     {
+     /**
+      * \addtogroup IO
+      * @{
+      */
+
+     class VOXEL_EXPORT SPIStreamer : public Streamer
+     {
+     protected:
+ 
+       virtual bool _start();
+       virtual bool _capture(RawDataFramePtr &p);
+       virtual bool _stop();
+  
+     public:
+       SPIStreamer(char *devpath);
+  
+       virtual ~USBBulkStreamer();
+  
+       virtual bool isInitialized();
+  
+       virtual bool setBufferSize(size_t bufferSize);
+  
+       // All these three are dummy
+       virtual bool getSupportedVideoModes(Vector<VideoMode> &videoModes);
+       virtual bool getCurrentVideoMode(VideoMode &videoMode);
+       virtual bool setVideoMode(const VideoMode &videoMode);
+
+     };
+     /**
+      * @}
+      */
+
+     }
+
+     #endif // USB_BULK_STREAMER_H
+
+and,
+
+
