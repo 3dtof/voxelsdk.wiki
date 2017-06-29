@@ -6,7 +6,7 @@ Streamer is a C++ class that functions as data source inside Voxel SDK. The sect
 
    application <-- Rest of VoxelSDK <-- USBBulkStreamer <-- libusb <-- usbio  <--  OPT8320 FX2
 
-where `UVCStreamer` and `USBBulkStreamer` are pre-included in Voxel SDK, both are subclasses of `Streamer`, which we will talk about next.
+where `[UVCStreamer](https://github.com/3dtof/voxelsdk/blob/master/Voxel/UVC.h)` and '[USBBulkStreamer](https://github.com/3dtof/voxelsdk/blob/master/Voxel/USBBulkStreamer.h)' are pre-included in Voxel SDK, both are subclasses of `Streamer`, which we will talk about next.
 
 ## Streamer Interface
 
