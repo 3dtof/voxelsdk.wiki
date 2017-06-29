@@ -36,7 +36,7 @@ Physical implementation of SPI can vary greatly in embedded systems.  Linux kern
 
 The above lines are taken from an [online example.](https://armbedded.taskit.de/node/318).  Depending on your specific hardware platform and kernel driver implementation, the naming and major/minor versioning may be different.  Once SPI becomes accessible through the device enumeration like above, one can `open()`, `close()` these ports, use `ioctl()` to control these ports, and `read()` from and `write()` to them, as the [example](https://armbedded.taskit.de/node/318) shows.
 
-To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp, so that they look like this:
+To create the SPIStreamer class, first create SPIStreamer.h to look like this:
 
      /*
       * TI Voxel Lib component.
@@ -83,7 +83,6 @@ To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp,
   
        virtual bool setBufferSize(size_t bufferSize);
   
-       // All these three are dummy
        virtual bool getSupportedVideoModes(Vector<VideoMode> &videoModes);
        virtual bool getCurrentVideoMode(VideoMode &videoMode);
        virtual bool setVideoMode(const VideoMode &videoMode);
@@ -95,8 +94,8 @@ To create the SPIStreamer class, first create SPIStreamer.h and SPIStreamer.cpp,
 
      }
 
-     #endif // USB_BULK_STREAMER_H
+     #endif // SPI_STREAMER_H
 
-Now, edit `SPIStreamer.cpp` to filling the functions as required to operate SPI using `open()`, `close()`, `read()`, `write()` and `ioctl()` implement the required methods.
+Now, edit `SPIStreamer.cpp` to filling the functions as required to operate SPI using `open()`, `close()`, `read()`, `write()` and `ioctl()` implement the required methods. Consult [this file](https://github.com/3dtof/voxelsdk/blob/master/Voxel/VideoMode.h) to understand VideoMode.
 
 
