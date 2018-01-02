@@ -32,9 +32,21 @@ This method uses only the amplitude information from depth camera. Here, steps a
 See [here](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html#setup) for a step-by-step example of this procedure. This link is for a regular camera and not depth camera. However, by using only amplitude image of depth camera we are effectively using it like a regular camera.
 
 ### Method 2
-Here, we will use amplitude and phase information together to require lesser number of captures and do lens calibration without chess board pattern.
+Here, we will use amplitude and phase information together to acquire two captures and do lens calibration without a chess board pattern.  This method assumes some preconditions:
 
-# TBD
+A.  The camera optical axis is perpendicular to a flat wall.
+B.  The camera can traverse along the optical axis accurately.
+C.  The lens has a circular aperture.
+D.  The camera's tangential distortion is negligible.
+
+With the above assumption, the calibration steps are as follow:
+
+1. Acquire phase at two positions
+2. Find the "normal" pixel, (Nx, Ny), which is the pixel with the smallest deltaPhase between the two positions
+3. For every pixel (x, y), compute direction cosines by cosTheta = deltaPhase(Nx, Ny) / deltaPhaseAvg(x, y).
+4. Translate cosTheta to (Cx, Cy) and find tanTheta
+5. Estimate lens parameter f, k1, k2, k3 by fitting polynomial to tanTheta = f*r*(1+k1*r^2+k2*r^4+k3*r^6), where r = pixel distance from normal pixel (Nx, Ny).
+
 
 
 
