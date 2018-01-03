@@ -38,17 +38,12 @@ A.  The camera optical axis is perpendicular to a flat wall.
 B.  The camera can traverse along the optical axis accurately.
 C.  The lens has a circular aperture.
 D.  The camera's tangential distortion is negligible.
+E.  The camera's optical center is already known. 
 
-With the above assumption, the calibration steps are as follow:
+With the above assumptions, the calibration steps are as follow:
 
-1. Acquire phase at two positions
-2. Find the "normal" pixel, (Nx, Ny), which is the pixel with the smallest deltaPhase between the two positions
+1. Acquire phase at two positions. Acquire sufficient frames and compute the temporal mean of the phase at both the positions. Compute deltaPhase, which is the difference in mean phase for all pixels for the two positions. 
+2. Find the "normal" pixel, (Nx, Ny), which is the pixel with the smallest deltaPhase between the two positions. 
 3. For every pixel (x, y), compute direction cosines by cosTheta = deltaPhase(Nx, Ny) / deltaPhaseAvg(x, y).
 4. Translate cosTheta to (Cx, Cy) and find tanTheta
 5. Estimate lens parameter f, k1, k2, k3 by fitting polynomial to tanTheta = f*r*(1+k1*r^2+k2*r^4+k3*r^6), where r = pixel distance from normal pixel (Nx, Ny).
-
-
-
-
-
-
