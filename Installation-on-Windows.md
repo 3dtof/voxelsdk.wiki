@@ -5,7 +5,7 @@ Voxel-SDK binaries have been built with Visual Studio 2013 (VS2013). So, all pre
 ## Prerequisites
 Before Voxel-SDK can be installed on Windows, the following pre-requisites have to installed.
 
-1. Qt5 for Windows. [Click here for Qt 5.4 (64-bit).](https://download.qt.io/archive/qt/5.4/5.4.2/)
+1. Qt5 for Windows. [Click here for Qt 5.4 (64-bit).](https://download.qt.io/archive/qt/5.4/5.4.2/qt-opensource-windows-x86-msvc2013_64-5.4.2.exe)
 2. PCL-1.7.2. [https://github.com/3dtof/pcl/releases/tag/1.7.2].
 
 Note: Please use PCL-1.7.2-AllInOne-win64.exe for Release builds. For Debug mode, use PCL-1.7.2-AllInOne-win64-Debug.exe. Note that if you building Voxel SDK with RelWithDebInfo (Release with debug information) mode, then please use the release version of PCL and not the debug version. Please remember that if you use link with wrong version (Debug build of SDK with PCL in release mode or vice versa), SDK will throw access violation errors.
