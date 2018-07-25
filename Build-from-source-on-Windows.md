@@ -55,7 +55,7 @@ Once the source code is download, you can use CMake to configure and build as fo
 cd voxel-sdk
 mkdir build
 cd build
-set CMAKE_PREFIX_PATH=%CWD%;%CMAKE_PREFIX_PATH%
+set CMAKE_PREFIX_PATH=%CD%
 cmake-gui ..
 ```
 
